@@ -1,4 +1,5 @@
 const knex = require('../config/database')
+
 const query = `
     INSERT INTO users (
         first_name,

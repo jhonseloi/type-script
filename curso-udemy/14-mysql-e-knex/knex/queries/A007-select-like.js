@@ -1,4 +1,5 @@
 const knex = require('../config/database')
+
 const select = knex('users')
     .select('id', 'first_name')
     .where('first_name', 'like', '%ma%')
